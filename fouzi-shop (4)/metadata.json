@@ -1,0 +1,6 @@
+{
+  "name": "Fouzi Shop",
+  "description": "تطبيق ومعرض رقمي لطلبات المواد الغذائية بالجملة ونصف الجملة للمحلات والمتاجر مع سلة تسوق وإرسال الطلبات وتتبعها",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
